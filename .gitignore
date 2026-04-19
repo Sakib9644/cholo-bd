@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# Laravel
+bootstrap/cache
+storage
+vendor
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Testing
+.phpunit.result.cache
+coverage/
+
+# Build
+build/

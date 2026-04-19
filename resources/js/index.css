@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-slate-50 text-gray-800;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+}
+
+.card-soft {
+  box-shadow: 0 14px 34px -24px rgba(15, 23, 42, 0.45);
+}
+
+.primary-btn {
+  @apply px-4 py-2 bg-primary text-white rounded-lg hover:bg-opacity-90 transition;
+}
+
+.secondary-btn {
+  @apply px-4 py-2 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition;
+}
